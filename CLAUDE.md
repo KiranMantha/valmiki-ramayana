@@ -123,8 +123,20 @@ docs/WORKFLOW.md                 agents, stages, gates, feedback loop
 docs/STATUS.md                   status handoff
 docs/characters.md               verse-backed visual reference for each character
 docs/puranas.md                  Purana background stories (outside Valmiki, labelled)
-scenes/ep01-bala-kanda-shiva-bow/storyboard.md   Ep01 micro-shot storyboard
+docs/prologues.md                Valmiki backstories, with verification status per row
+scenes/<episode-folder>/         one folder per episode (see Episode folders)
 ```
+
+## Episode folders
+
+Each episode has its own folder under `scenes/`, named `epNN-<kanda>-<short-title>`, for example `scenes/ep01-bala-kanda-shiva-bow/`.
+
+Rules:
+- **One folder per episode.** Never write one episode's files into another episode's folder, and never overwrite an earlier episode to make room for a later one.
+- **Each folder holds everything for that episode:** `plot.md` (the episode's plot, sargas and verse ranges), `dialogue.md` (every line, keyed to its verse), `storyboard.md` (the micro-shots), and `README.md` (a short summary with links).
+- **Each episode links back to the episode before it** in its `README.md`, and names the verses it continues from. Episode 1 links to the prologue file.
+- **Changing an earlier episode** needs a new commit and the owner's approval. Later episodes must not be edited to fit a change to an earlier one without that approval.
+- **Shared material** (character sheets, the prologue list, verse checks) stays in `docs/` and `VERIFICATION.md`. Episode folders link to it rather than copying it.
 
 ## Working style
 
