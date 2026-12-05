@@ -131,6 +131,16 @@ Speaker matters. Where a description is given by someone inside the story, it is
 
 ---
 
+## Scene attire (SCENE: painted from context, not canon)
+
+These entries fill gaps where the verses are silent. They never contradict a verse. Review them separately from the verse-backed sections above.
+
+- **Rama, forest scenes:** simple ascetic dress, matching the bark garments in 2.52.70, unless a scene shows otherwise. Hair in matted locks (2.52.69).
+- **Lakshmana, forest scenes:** matches Rama's exile dress, with bow, quiver, and sword (2.52.11).
+- **Hanuman, vanara scenes:** minimal warrior dress, a loincloth or waist cloth suited to a forest vanara. The verses don't describe it.
+- **Sugriva and vanara leaders, court scenes:** simple royal jewellery and a garland suitable for a forest kingdom. The verses don't describe it.
+- **Rakshasa soldiers, battle scenes:** armour and weapons suited to a battlefield. The verses only describe the battle, not the armour.
+
 ## Not yet verified (no entries until checked)
 - Dasharatha, Kaushalya, Kaikeyi, Sumitra, Bharata, Shatrughna.
 - Vishvamitra, Vashistha, Parashurama, Guha, Shabari.

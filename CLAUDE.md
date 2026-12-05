@@ -65,6 +65,20 @@ No paid generation (images or video) starts until the owner approves these gates
 - G4: scene list
 - G6: pilot
 
+## Attire: two tiers
+
+Appearance (skin, build, features, hair, eyes) follows the strict rule above.
+
+Attire follows two tiers:
+
+1. **Verse attire:** a verse describes the dress. It is canon and carries a verse reference (for example, Rama's bark garments at 2.52.70).
+2. **Scene attire:** the verses are silent. Paint the dress from the scene's setting, season, and status. Tag it `SCENE` instead of a verse reference.
+
+Rules for scene attire:
+- It can never contradict a verse. If a verse describes the dress, the verse wins and the scene version is dropped.
+- It is recorded in `docs/characters.md` under a `SCENE` heading so the owner can review it separately.
+- It is a design choice, not canon. Do not cite it as Valmiki.
+
 ## Visual generation
 
 - Use only traits that have a CONFIRMED or PARTIAL verdict. Everything else stays neutral.
