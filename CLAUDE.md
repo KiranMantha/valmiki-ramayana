@@ -78,6 +78,7 @@ CLAUDE.md                        this file
 VERIFICATION.md                  claim-by-claim checks against the verses
 docs/WORKFLOW.md                 agents, stages, gates, feedback loop
 docs/STATUS.md                   status handoff
+docs/characters.md               verse-backed visual reference for each character
 scenes/ep01-bala-kanda-shiva-bow/storyboard.md   Ep01 micro-shot storyboard
 ```
 
