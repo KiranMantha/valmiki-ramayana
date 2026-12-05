@@ -138,6 +138,13 @@ Rules:
 - **Changing an earlier episode** needs a new commit and the owner's approval. Later episodes must not be edited to fit a change to an earlier one without that approval.
 - **Shared material** (character sheets, the prologue list, verse checks) stays in `docs/` and `VERIFICATION.md`. Episode folders link to it rather than copying it.
 
+## Format
+
+- **Episodes:** 16:9, **10 minutes** each (owner decision, 2026-12-06). This replaces the earlier 5 to 8 minute target.
+- **Shots:** micro-shots of 3 to 5 seconds, so an episode needs about 120 to 200 shots.
+- **Trailers:** about 60 seconds, 16:9, each in its own folder under `trailers/`.
+- **Timing:** each storyboard gives its duration per shot. Totals are checked by summing the shot durations, not by estimate.
+
 ## Working style
 
 - Keep notes short and factual. Put a verse reference beside every claim.

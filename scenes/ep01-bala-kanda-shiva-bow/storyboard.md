@@ -9,7 +9,7 @@ Source: Valmiki Ramayana, Bala Kanda, sargas 66 and 67 (valmikiramayan.net). Ver
 - **D**: dialogue. Verbatim line must be copied from the verse before production
 
 ## Scope note
-The verses for sargas 66 and 67 cover about 4 minutes at this pacing. A 5 to 8 minute episode needs either a bridging scene from the sarga before (1.65, the legend of Vishvamitra) or a decision to hold the episode at about 4 minutes. This is an open decision for the director. The cold open below adds about 60 seconds.
+The verses for sargas 66 and 67 cover about 4 minutes at this pacing. A 10 minute episode (owner decision, 2026-12-06) needs either a bridging scene from the sarga before (1.65, the legend of Vishvamitra) or a decision to hold the episode at about 4 minutes. This is an open decision for the director. The cold open below adds about 60 seconds.
 
 ## Cold open: prologues (non-chronological, director's order)
 
