@@ -19,7 +19,8 @@ Status key:
 | # | Backstory | Sarga | Status | Use |
 |---|---|---|---|---|
 | B1 | Narada tells Valmiki about Rama; the poem's frame | 1.1 to 1.3 | V (1.1.1, 1.1.2, 1.1.7, 1.1.8) | Opening narration |
-| B2 | Ravana's boon; the gods complain to Brahma; Brahma says the boon excluded humans | 1.15 | V (1.15.1, 1.15.6, 1.15.7) | First prologue scene. Main "why" for the epic. |
+| B2 | Ravana's boon: it excluded gandharvas, yakshas, gods and demons. Brahma says only a human can kill him | 1.15.1 to 1.15.14 | V (1.15.1, 1.15.6, 1.15.7, 1.15.13, 1.15.14) | First prologue scene. Main "why" for the epic. Note: the verses list the excluded beings and do not name humans as excluded. |
+| B15 | Rama is born to Kausalya at an auspicious hour; the gods receive their share of the offering | 1.18.1, 1.18.8 to 1.18.11, 1.18.17 | V (summaries checked) | Rama's birth. The verses never name payasam; the offering is only "portion of sacrificial oblation" (1.18.1). |
 | B3 | Vishnu decides to be born as a human to destroy Ravana | 1.15 to 1.16 | V (1.15 introduction; 1.16.2 to 1.16.3 on Vishnu asking the gods for a plan) | Links the gods' request to Rama's birth |
 | B4 | Dasharatha's sacrifice (putrakameshti) under Rishyashringa, and Vishnu's choice of Dasharatha as father | 1.9, 1.15 to 1.16 | V (1.9 introduction; 1.16.8 Vishnu chooses Dasharatha) | Explains the four princes' birth |
 | B5 | The gods create the vanaras (monkeys) to help Rama | 1.17 | V (1.17.2, 1.17.37) | Valmiki's own reason for the monkeys |

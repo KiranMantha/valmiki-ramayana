@@ -9,7 +9,38 @@ Source: Valmiki Ramayana, Bala Kanda, sargas 66 and 67 (valmikiramayan.net). Ver
 - **D**: dialogue. Verbatim line must be copied from the verse before production
 
 ## Scope note
-The verses for sargas 66 and 67 cover about 4 minutes at this pacing. A 5 to 8 minute episode needs either a bridging scene from the sarga before (1.65, the legend of Vishvamitra) or a decision to hold the episode at about 4 minutes. This is an open decision for the director.
+The verses for sargas 66 and 67 cover about 4 minutes at this pacing. A 5 to 8 minute episode needs either a bridging scene from the sarga before (1.65, the legend of Vishvamitra) or a decision to hold the episode at about 4 minutes. This is an open decision for the director. The cold open below adds about 40 seconds.
+
+## Cold open: prologues (non-chronological, director's order)
+
+Order chosen by the director: the villain first, then Sita, then Rama. Valmiki's own sequence is 1.15 (Ravana's boon), 1.18 (Rama's birth), then 1.66 (Sita at Mithila). The cold open reorders these on purpose. Each prologue shot is Valmiki canon, so nothing here is PURANA-tagged.
+
+### Prologue A: The villain (1.15)
+
+| Shot | Verse | Dur | Visual and camera | Dialogue / sound | Status |
+|---|---|---|---|---|---|
+| P01 | 1.15.13 | 4s | Ravana's boon shown as a list: gods, gandharvas, yakshas, and demons cannot kill him. Text-style insert, no face of Ravana. | Narration [D] | V |
+| P02 | 1.15.14 | 4s | Brahma tells the gods that only a human can kill Ravana. Heaven council, wide shot. | Brahma's words [D] | V |
+| P03 | 1.15.33 | 4s | The gods plead: Ravana torments the sages. Low-angle on the gods. | Gods' plea [D] | V |
+| P04 | 1.15.21b to 1.15.22a | 4s | The gods go to Vishnu and ask him to take human birth and slay Ravana. | [D] | V |
+| P05 | 1.15.25b to 1.15.26a | 4s | Vishnu resolves to be born in the human world. Slow push-in on Vishnu. | [D] | V |
+
+### Prologue B: Sita (1.66.13 to 1.66.14)
+
+| Shot | Verse | Dur | Visual and camera | Dialogue / sound | Status |
+|---|---|---|---|---|---|
+| P06 | 1.66.13 | 4s | Janaka ploughs a furrow. An infant is found in the earth. | Janaka's narration [D] | V |
+| P07 | 1.66.14 | 4s | Janaka raises the girl as his own daughter. | [D] | V |
+
+### Prologue C: Rama (1.18.1, 1.18.8 to 1.18.11, 1.18.17)
+
+| Shot | Verse | Dur | Visual and camera | Dialogue / sound | Status |
+|---|---|---|---|---|---|
+| P08 | 1.18.1 | 3s | The gods receive their share of the sacrificial offering and return to their realms. | None | V |
+| P09 | 1.18.8 to 1.18.11 | 5s | Rama is born to Kausalya at an auspicious hour. Warm close-up on the newborn. | None | V |
+| P10 | 1.18.17 | 4s | Celestial singers, dancers, and drums. Flowers fall from the sky. | Celestial music | V |
+
+**Hand-off to the main story:** title card "Bala Kanda" over a dawn shot. The main story begins at Scene 1.
 
 ## Scene 1: Dawn at Mithila (1.66.1 to 1.66.2)
 
