@@ -29,9 +29,9 @@ Status key:
 | B9 | Uma's curse | 1.36 | S (contents heading) | Probably off-screen |
 | B10 | Ahalya's curse and redemption | 1.48 to 1.50 | S (contents list) | Needed for the Ahalya scene |
 | B11 | Vishvamitra's rise from king to sage; Kamadhenu; the feud with Vasishtha | 1.51 to 1.57 | S (contents list: 1.51 to 1.55) | Explains Vishvamitra's bond with Rama |
-| B12 | Sita's birth; Janaka's words on her birth | 1.66 | V (1.66.1 to 1.66.8; introduction notes the concise birth account) | Sita introduction |
+| B12 | Sita's birth: Janaka finds the infant while ploughing, and raises her as his daughter | 1.66.13 to 1.66.14 | V (summary of 1.66.13 and 1.66.14 checked) | Sita introduction. Ep01 S13 and S14 use these verses. |
 | B13 | Shiva's bow given to Devarata, then to Janaka's house | 1.66 | V (1.66.8, 1.66.12 to 1.66.13) | Sets up the bow scene |
-| B14 | Rama breaks the bow and wins Sita | 1.67 | S (Shastri chapter 67; verse numbers unchecked) | Ep01 climax |
+| B14 | Rama strings the bow, it breaks, and the earth trembles | 1.67.16 to 1.67.18 | V (summary of 1.67.16 to 1.67.18 checked) | Ep01 climax |
 
 Note for Ep01: the storyboard uses 1.66 to 1.67 for the bow. B13 and B14 are the verses that set it up.
 
