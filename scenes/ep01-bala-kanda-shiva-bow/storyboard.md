@@ -9,7 +9,7 @@ Source: Valmiki Ramayana, Bala Kanda, sargas 66 and 67 (valmikiramayan.net). Ver
 - **D**: dialogue. Verbatim line must be copied from the verse before production
 
 ## Scope note
-The verses for sargas 66 and 67 cover about 4 minutes at this pacing. A 5 to 8 minute episode needs either a bridging scene from the sarga before (1.65, the legend of Vishvamitra) or a decision to hold the episode at about 4 minutes. This is an open decision for the director. The cold open below adds about 40 seconds.
+The verses for sargas 66 and 67 cover about 4 minutes at this pacing. A 5 to 8 minute episode needs either a bridging scene from the sarga before (1.65, the legend of Vishvamitra) or a decision to hold the episode at about 4 minutes. This is an open decision for the director. The cold open below adds about 45 seconds.
 
 ## Cold open: prologues (non-chronological, director's order)
 
@@ -32,13 +32,16 @@ Order chosen by the director: the villain first, then Sita, then Rama. Valmiki's
 | P06 | 1.66.13 | 4s | Janaka ploughs a furrow. An infant is found in the earth. | Janaka's narration [D] | V |
 | P07 | 1.66.14 | 4s | Janaka raises the girl as his own daughter. | [D] | V |
 
-### Prologue C: Rama (1.18.1, 1.18.8 to 1.18.11, 1.18.17)
+### Prologue C: Rama (1.16.27 to 1.16.29, 1.18.1, 1.18.8 to 1.18.11, 1.18.17)
 
 | Shot | Verse | Dur | Visual and camera | Dialogue / sound | Status |
 |---|---|---|---|---|---|
-| P08 | 1.18.1 | 3s | The gods receive their share of the sacrificial offering and return to their realms. | None | V |
-| P09 | 1.18.8 to 1.18.11 | 5s | Rama is born to Kausalya at an auspicious hour. Warm close-up on the newborn. | None | V |
-| P10 | 1.18.17 | 4s | Celestial singers, dancers, and drums. Flowers fall from the sky. | Celestial music | V |
+| P08 | 1.16.27 to 1.16.29 | 5s | Dasharatha divides the payasa (the sacred sweet from the sacrifice) into portions. Gives a half to Kausalya, then a quarter to Sumitra, then Kaikeyi, then the last part to Sumitra again. Hands and bowl, medium shot. | None | V (fractions for Kaikeyi's share need a check) |
+| P09 | 1.18.1 | 3s | The gods receive their share of the sacrificial oblation and return to their realms. | None | V |
+| P10 | 1.18.8 to 1.18.11 | 5s | Rama is born to Kausalya at an auspicious hour. Warm close-up on the newborn. | None | V |
+| P11 | 1.18.17 | 4s | Celestial singers, dancers, and drums. Flowers fall from the sky. | Celestial music | V |
+
+Cold open shot count: P01 to P11 (11 shots, about 45 seconds).
 
 **Hand-off to the main story:** title card "Bala Kanda" over a dawn shot. The main story begins at Scene 1.
 
