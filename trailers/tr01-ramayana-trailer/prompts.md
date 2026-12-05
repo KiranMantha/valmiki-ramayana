@@ -10,6 +10,27 @@ Shared style line (paste at the end of every prompt):
 Shared negative prompt (if the tool has one):
 "text, watermark, subtitles, modern clothing, photorealism, 3D render, extra limbs, morphing faces, close-up of faces"
 
+## Style v2 (from the reference video's style notes)
+
+Use this line in place of the shared style line above. Style only: it describes how the frame is painted and moves, not what it shows.
+
+"Semi-realistic digital painting, visible brushwork, soft edge blending, dramatic chiaroscuro, strong rim lighting, golden highlights on metal, camera push-ins, pans and zooms, parallax depth, 16:9, no text or watermark."
+
+Elements from the reference notes that are NOT used, because the verses do not support them yet (UNVERIFIED, CLAUDE.md): horned dark-armour demons, red demon eyes, underwater caverns, Vajra thunderbolt motif. Speed lines and electric lightning are style effects only, and are used only where the verse shows a strong event (T08).
+
+Owner decision needed: the reference uses a vertical YouTube Short with letterbox bars. CLAUDE.md sets 16:9 for episodes and trailers. The prompts below stay 16:9 until you decide.
+
+### Revised complex shots (Style v2)
+
+T07 | 1.67.16 | 5s
+A vast stone hall with golden light falling from high windows and thousands of silhouetted onlookers. A young man, seen from behind in a low-angle shot, grips a great bow. Visible brushwork, soft rim light on his shoulders. Hushed, tense mood. [Style v2]
+
+T08 | 1.67.17 to 1.67.18 | 5s
+Slow motion. The great bow snaps in the middle, with a burst of golden sparks and a flash of white light. Dust streaks outward, the ground cracks, and the crowd is thrown back. Tight low-angle shot, then a wide shot of the shaking hall. [Style v2]
+
+T12 | 5.1 | 5s
+Anime action staging: a small silhouette leaps from a cliff over a vast sea, with speed streaks behind, wind-blown cloth, and water splashes below. Dramatic low-angle shot, the figure small against towering clouds. [Style v2]
+
 ---
 
 T01 | 1.15.13 | 5s
