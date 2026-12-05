@@ -9,7 +9,7 @@ Source: Valmiki Ramayana, Bala Kanda, sargas 66 and 67 (valmikiramayan.net). Ver
 - **D**: dialogue. Verbatim line must be copied from the verse before production
 
 ## Scope note
-The verses for sargas 66 and 67 cover about 4 minutes at this pacing. A 5 to 8 minute episode needs either a bridging scene from the sarga before (1.65, the legend of Vishvamitra) or a decision to hold the episode at about 4 minutes. This is an open decision for the director. The cold open below adds about 45 seconds.
+The verses for sargas 66 and 67 cover about 4 minutes at this pacing. A 5 to 8 minute episode needs either a bridging scene from the sarga before (1.65, the legend of Vishvamitra) or a decision to hold the episode at about 4 minutes. This is an open decision for the director. The cold open below adds about 60 seconds.
 
 ## Cold open: prologues (non-chronological, director's order)
 
@@ -32,16 +32,24 @@ Order chosen by the director: the villain first, then Sita, then Rama. Valmiki's
 | P06 | 1.66.13 | 4s | Janaka ploughs a furrow. An infant is found in the earth. | Janaka's narration [D] | V |
 | P07 | 1.66.14 | 4s | Janaka raises the girl as his own daughter. | [D] | V |
 
-### Prologue C: Rama (1.16.27 to 1.16.29, 1.18.1, 1.18.8 to 1.18.11, 1.18.17)
+### Prologue C: Rama and the brothers (1.16.27 to 1.16.29, 1.18.1, 1.18.8 to 1.18.11, 1.18.13 to 1.18.14, 1.18.17)
+
+The payasa is divided by fraction of the whole, computed from 1.16.27 to 1.16.29: Kausalya 1/2, Sumitra 1/4 then 1/8 (total 3/8), Kaikeyi 1/8. Check: 1/2 + 3/8 + 1/8 = 1.
 
 | Shot | Verse | Dur | Visual and camera | Dialogue / sound | Status |
 |---|---|---|---|---|---|
-| P08 | 1.16.27 to 1.16.29 | 5s | Dasharatha divides the payasa (the sacred sweet from the sacrifice) into portions. Gives a half to Kausalya, then a quarter to Sumitra, then Kaikeyi, then the last part to Sumitra again. Hands and bowl, medium shot. | None | V (fractions for Kaikeyi's share need a check) |
-| P09 | 1.18.1 | 3s | The gods receive their share of the sacrificial oblation and return to their realms. | None | V |
-| P10 | 1.18.8 to 1.18.11 | 5s | Rama is born to Kausalya at an auspicious hour. Warm close-up on the newborn. | None | V |
-| P11 | 1.18.17 | 4s | Celestial singers, dancers, and drums. Flowers fall from the sky. | Celestial music | V |
+| P08 | 1.16.27 | 4s | Dasharatha gives half of the payasa to Kausalya. Bowl split in half on screen. | None | V |
+| P09 | 1.16.27 | 3s | Of what remains, he gives half to Sumitra: a quarter of the whole. | None | V |
+| P10 | 1.16.28 | 4s | Of what remains, half goes to Kaikeyi: an eighth of the whole, given for the sake of a son. | [D] | V |
+| P11 | 1.16.29 | 4s | After reflection, the last eighth goes to Sumitra again. Sumitra's total: three eighths. | [D] | V |
+| P12 | 1.18.1 | 3s | The gods receive their share of the sacrificial oblation and return to their realms. | None | V |
+| P13 | 1.18.8 to 1.18.11 | 5s | Rama is born to Kausalya at an auspicious hour. Warm close-up on the newborn. | None | V |
+| P14 | 1.18.13 to 1.18.14 | 4s | Bharata is born to Kaikeyi. Sumitra gives birth to Lakshmana and Shatrughna. | None | V |
+| P15 | 1.18.17 | 4s | Celestial singers, dancers, and drums. Flowers fall from the sky. | Celestial music | V |
 
-Cold open shot count: P01 to P11 (11 shots, about 45 seconds).
+**Note on the division:** the fractions are a verse-derived fact. The verses say Kaikeyi's eighth is given "for the sake of obtaining sons" (1.16.28). Bharata is born to Kaikeyi (1.18.13), and Sumitra's two parts produce Lakshmana and Shatrughna (1.18.14). Use the fraction only as written here.
+
+Cold open shot count: P01 to P15 (15 shots, about 60 seconds).
 
 **Hand-off to the main story:** title card "Bala Kanda" over a dawn shot. The main story begins at Scene 1.
 
