@@ -1,115 +1,117 @@
-# Embedded Backstories in Valmiki Ramayana
+# Embedded Backstories in the Valmiki Ramayana
 
-Purpose: list every backstory inside the Valmiki text that explains *why* an event happens. Use these as candidates for episode prologues, cutaways, and character notes.
+Purpose: every backstory inside the Valmiki text that explains *why* an event happens. Candidates for episode prologues, cutaways, and character notes.
 
-Scope rules (from CLAUDE.md):
-- Only Valmiki counts as canon. Everything here is from the Valmiki text itself, so it is canon and can be shown in the main plot.
-- Puranic material is a different tier. It is listed in `docs/puranas.md`, not here.
-- Uttara Kanda is deferred by the owner. Its entries are listed for planning only and are not to be produced yet.
+Rules (from CLAUDE.md):
+- Only Valmiki text counts here, so these items are canon and can appear in the main plot.
+- Puranic material is a separate tier and is listed in `docs/puranas.md`.
+- Uttara Kanda is deferred by the owner. Its rows are for planning only.
 
 Status key:
-- **V:** the verse or verse heading was checked on the Sanskrit or translation page.
-- **S:** the story and sarga were found in a search summary or secondary index. Verse numbers still need checking.
-- **UV:** unverified. The story is known to be in the text, but the sarga number has not been checked.
+- **V:** verse numbers were checked on a Sanskrit or translation page.
+- **S:** the story and sarga come from a summary or index. Verse numbers still need checking.
+- **UV:** unverified. The sarga has not been checked.
 
 ---
 
 ## Bala Kanda (in use now)
 
-| # | Backstory | Sarga | Status | Why it matters for the series |
+| # | Backstory | Sarga | Status | Use |
 |---|---|---|---|---|
-| B1 | Narada tells Valmiki about Rama; the poem is framed | 1.1 to 1.3 | V (1.1.1, 1.1.2, 1.1.7, 1.1.8 seen) | Opening frame. Show as the narrator's voice. |
-| B2 | Ravana's boon and the gods' complaint to Brahma. Brahma says Ravana asked for protection from gods, gandharvas, and demons, but not from humans | 1.15 | V (1.15.1, 1.15.6, 1.15.7) | The main "why" for the whole epic. Use as the first prologue scene. |
-| B3 | Vishnu promises to take human birth to destroy Ravana | 1.15 to 1.16 | V (summary page for 1.15) | Links the gods' request to Rama's birth. |
-| B4 | Dasharatha's putrakameshti sacrifice, led by Rishyashringa | 1.8 to 1.16 | S (1.15 summary says the ritual is under way) | Explains how the four princes are born. Check exact sargas before use. |
-| B5 | Vishnu's helpers: gods create the vanaras (monkeys) to help Rama | 1.17 | V (1.17.2, 1.17.37 seen) | Explains why monkeys join the story. This is Valmiki's reason, not Nandi's. |
-| B6 | Hanuman is son of the wind-god (Marut) | 1.17 | V (1.17.16 seen) | Short mention. Full birth story is in Kishkindha 66 (see K4). |
-| B7 | Legend of Brahmadatta and Kushanabha (Vishvamitra's ancestry) | 1.33 to 1.34 | S (contents list) | Explains Vishvamitra's royal origin. |
-| B8 | Legend of the River Ganga's descent | 1.35 to 1.44 | S (contents list shows 1.35 heading) | Origin of Ayodhya's ancestors (Sagara, Bhagiratha). |
-| B9 | Uma's curse | 1.36 | S (contents heading) | Background to Shiva's family. Probably not needed on screen. |
-| B10 | Ahalya's curse and redemption | 1.48 to 1.50 | S (contents list shows 1.50 redemption) | Key for the Rama-Ahalya scene in the Aranya cycle. |
-| B11 | Vishvamitra's rise from king to sage | 1.51 to 1.57 | S (contents list: 1.51 to 1.55) | Explains why Vishvamitra fights Vasishtha, and his bond to Rama. |
-| B12 | Sage Vishvamitra and Kamadhenu (the sacred cow) | 1.53 to 1.54 | S (contents list) | Part of B11. |
-| B13 | Sita's birth from the furrow (Janaka's field) | 1.66 | V (Kishkindha 66 introduction names 1.66 as Sita's birth) | Key prologue for the Sita introduction. Check the verse text before use. |
-| B14 | Shiva's bow passed to Janaka's family | 1.66 to 1.67 | UV | Ties to the bow-breaking scene in Ep01. |
+| B1 | Narada tells Valmiki about Rama; the poem's frame | 1.1 to 1.3 | V (1.1.1, 1.1.2, 1.1.7, 1.1.8) | Opening narration |
+| B2 | Ravana's boon; the gods complain to Brahma; Brahma says the boon excluded humans | 1.15 | V (1.15.1, 1.15.6, 1.15.7) | First prologue scene. Main "why" for the epic. |
+| B3 | Vishnu decides to be born as a human to destroy Ravana | 1.15 to 1.16 | V (1.15 introduction; 1.16.2 to 1.16.3 on Vishnu asking the gods for a plan) | Links the gods' request to Rama's birth |
+| B4 | Dasharatha's sacrifice (putrakameshti) under Rishyashringa, and Vishnu's choice of Dasharatha as father | 1.9, 1.15 to 1.16 | V (1.9 introduction; 1.16.8 Vishnu chooses Dasharatha) | Explains the four princes' birth |
+| B5 | The gods create the vanaras (monkeys) to help Rama | 1.17 | V (1.17.2, 1.17.37) | Valmiki's own reason for the monkeys |
+| B6 | Hanuman is son of the wind-god (Marut) | 1.17 | V (1.17.16 summary) | Short mention. Full birth story is K4. |
+| B7 | Brahmadatta and Kushanabha: Vishvamitra's royal ancestry | 1.33 to 1.34 | S (contents list) | Vishvamitra's background |
+| B8 | Ganga's descent; Sagara and Bhagiratha | 1.35 to 1.44 | S (contents list) | Ayodhya's ancestry |
+| B9 | Uma's curse | 1.36 | S (contents heading) | Probably off-screen |
+| B10 | Ahalya's curse and redemption | 1.48 to 1.50 | S (contents list) | Needed for the Ahalya scene |
+| B11 | Vishvamitra's rise from king to sage; Kamadhenu; the feud with Vasishtha | 1.51 to 1.57 | S (contents list: 1.51 to 1.55) | Explains Vishvamitra's bond with Rama |
+| B12 | Sita's birth; Janaka's words on her birth | 1.66 | V (1.66.1 to 1.66.8; introduction notes the concise birth account) | Sita introduction |
+| B13 | Shiva's bow given to Devarata, then to Janaka's house | 1.66 | V (1.66.8, 1.66.12 to 1.66.13) | Sets up the bow scene |
+| B14 | Rama breaks the bow and wins Sita | 1.67 | S (Shastri chapter 67; verse numbers unchecked) | Ep01 climax |
 
-Note for Ep01: the storyboard uses 1.66 to 1.67 for the bow. B13 and B14 are the verses that set up the bow.
+Note for Ep01: the storyboard uses 1.66 to 1.67 for the bow. B13 and B14 are the verses that set it up.
 
 ---
 
 ## Ayodhya Kanda
 
-| # | Backstory | Sarga | Status | Note |
+| # | Backstory | Sarga | Status | Use |
 |---|---|---|---|---|
-| A1 | Dasharatha's curse-story (sage's curse for a boy's death) | UV | UV | Known to be in the text. Check the sarga before use. |
+| A1 | Dasharatha's past sin and the sage's curse | UV | UV | Check before use |
 | A2 | Kaikeyi's boons and Manthara's influence | UV | UV | Central to the exile. Check before use. |
 
 ---
 
 ## Aranya Kanda
 
-| # | Backstory | Sarga | Status | Note |
+| # | Backstory | Sarga | Status | Use |
 |---|---|---|---|---|
-| R1 | Kabandha's curse and release | UV | UV | Likely near 3.69 to 3.71. Verify. |
-| R2 | Shabari's story | UV | UV | Likely near 3.74. Verify. |
-| R3 | Jatayu's history | UV | UV | Verify sarga. |
+| R1 | Kabandha, a demon under a curse from sage Sthulashira; freed when Rama cuts off his arms | 3.69 to 3.73 | V (3.69.1, 3.69.3 to 3.69.5 seen); curse detail S | Cutaway in the Kabandha scene |
+| R2 | Shabari's hermitage and her readiness for death | 3.74 | V (3.74.4, 3.74.5) | Shabari scene |
+| R3 | Jatayu's history | UV | UV | Check before use |
 
 ---
 
 ## Kishkindha Kanda
 
-| # | Backstory | Sarga | Status | Note |
+| # | Backstory | Sarga | Status | Use |
 |---|---|---|---|---|
-| K1 | Maya's sons Mayavi and Dundubhi; Vali kills Dundubhi and throws the carcass onto Matanga's hermitage | 4.11 | V (4.11 introduction seen) | Explains why Matanga curses Vali. Good cutaway. |
-| K2 | Matanga's curse: Vali cannot enter Rishyamuka hill | 4.11 | V (4.11 introduction seen) | Explains why Sugriva hides there. |
-| K3 | Vali's cave and Sugriva's betrayal story | 4.9 to 4.10 | S (4.9 via Sugriva's account in 4.11 summary) | Verify sarga. |
-| K4 | Hanuman's birth: an apsara (Punjikasthala, named Anjana) cursed to be a vanara; Kesari; Vayu | 4.66 | V (4.66 introduction seen) | **Valmiki's actual Hanuman birth story.** It is told by Jambavan. See correction below. |
-| K5 | Sampati and Jatayu's family | UV | UV | Verify sarga. |
+| K1 | Maya's sons Mayavi and Dundubhi; Vali kills Dundubhi and throws the body onto Matanga's hermitage | 4.11 | V (4.11 introduction) | Why Matanga curses Vali |
+| K2 | Matanga's curse: Vali cannot enter Rishyamuka hill | 4.11 | V (4.11 introduction) | Why Sugriva hides there |
+| K3 | Sugriva's account of the cave and the betrayal | 4.9 to 4.10 | S | Check before use |
+| K4 | Hanuman's birth: an apsara named Anjana is cursed to be a vanara; Kesari; Vayu | 4.66 | V (4.66 introduction; told by Jambavan) | Valmiki's actual Hanuman birth story |
+| K5 | Sampati and Jatayu's family | UV | UV | Check before use |
 
 ---
 
 ## Sundara Kanda
 
-| # | Backstory | Sarga | Status | Note |
+| # | Backstory | Sarga | Status | Use |
 |---|---|---|---|---|
-| S1 | Ravana's past conquests shown in Lanka | UV | UV | Verify sarga before use. |
-| S2 | Vibhishana's virtue in Lanka | UV | UV | Verify sarga. |
+| S1 | Ravana's past conquests, shown in Lanka | UV | UV | Check before use |
+| S2 | Vibhishana's virtue | UV | UV | Check before use |
 
 ---
 
 ## Yuddha Kanda
 
-| # | Backstory | Sarga | Status | Note |
+| # | Backstory | Sarga | Status | Use |
 |---|---|---|---|---|
-| Y1 | Indrajit's boon | UV | UV | Verify sarga. |
-| Y2 | Kumbhakarna's waking and his boon | UV | UV | Verify sarga. Usually linked to Uttara. |
+| Y1 | Indrajit's boon | UV | UV | Check before use |
+| Y2 | Kumbhakarna's waking and boon | UV | UV | Usually tied to Uttara |
 
 ---
 
 ## Uttara Kanda (DEFERRED, planning only)
 
-| # | Backstory | Sarga | Status | Note |
+| # | Backstory | Sarga | Status | Use |
 |---|---|---|---|---|
-| U1 | Ravana's lineage and the boon that made him strong | Uttara 1 to 8 (start) | S (Dutt translation opening, Agastya speaks) | Deferred. |
-| U2 | Nandi's curse: Ravana mocks Nandi at Kailasa; Nandi says monkeys will destroy him | **16.13 to 16.15** | V (Devanagari 16.13 and 16.15 seen; wording in 16.15: monkeys will be born to bring about his destruction) | Valmiki's own reason for the monkeys. Deferred. |
-| U3 | Vedavati's curse: she is attacked by Ravana and curses him; she says she will be born again for his destruction | 17 | S (Shastri chapter 17) | Deferred. The claim that she is Sita is not in Valmiki's text; mark as an interpretive claim until checked. |
-| U4 | Nalakuvara's curse: Ravana's head breaks into seven if he forces a woman | 26 | S (Shastri chapter 26) | Deferred. Explains why Ravana avoids Rambha and other women. |
-| U5 | Ravana's assault on the women he abducted and their curse | 24 | S (Shastri chapter 24) | Deferred. |
-| U6 | Kumbhakarna's and Vibhishana's birth and boons | UV | UV | Deferred. |
-| U7 | Madhu's alliance | UV | UV | Deferred. |
+| U1 | Ravana's lineage, Sumali, Kubera, and the boon | Uttara 1 to 8 (start) | S (opening of Dutt's translation) | Deferred |
+| U2 | Nandi's curse: Ravana mocks Nandi at Kailasa; Nandi says monkeys will destroy him | **16.13 to 16.15** | V (16.13 and 16.15 in Devanagari) | Valmiki's own reason for the monkeys. Deferred. |
+| U3 | Vedavati's curse: Ravana assaults her; she curses him and says she will be reborn for his destruction | 17 | S (Shastri chapter 17) | Deferred. The Vedavati-is-Sita link is not in checked verses (UNVERIFIED). |
+| U4 | Rambha and Nalakuvara's curse: Ravana's head splits into seven if he forces a woman | 26 | S (Shastri chapter 26) | Deferred |
+| U5 | Ravana's abduction of women and the curses they bring | 24 | S (Shastri chapter 24) | Deferred |
+| U6 | Vibhishana's austerities alongside Ravana's | 10 | V (10.9 in Devanagari mentions Vibhishana's tapas; 10.10 to 10.11 Ravana's heads) | Deferred |
+| U7 | Kumbhakarna's birth and boon | UV | UV | Deferred |
 
 ---
 
-## Conflicts found while building this list
+## Conflicts
 
-1. **Hanuman's birth source.** One site says Uttara 35 tells Hanuman's birth. The Sanskrit text and the Valmiki introduction for Kishkindha 66 say the birth story is in Kishkindha 66, told by Jambavan. Use Kishkindha 66 (K4). Flag the Uttara 35 claim as **CONTRADICTED** until checked.
-2. **Vali and Ravana.** One source says Vali's fight with Ravana is in Uttara Kanda. Another says it is not in the original Ramayana. Mark as **UNVERIFIED**.
-3. **Sita as Vedavati's rebirth.** Valmiki's Vedavati story says she will be born again to bring about Ravana's end. The link to Sita is not checked against the verses. Mark as **UNVERIFIED**.
+1. **Hanuman's birth.** One source places it in Uttara 35. The Kishkindha 66 introduction places it in Kishkindha 66, told by Jambavan. Use K4. Uttara 35 is CONTRADICTED until checked.
+2. **Vali and Ravana.** One source says their fight is in Uttara Kanda; another says it is not in the original. UNVERIFIED.
+3. **Vedavati as Sita.** The rebirth is in the text; the identity link is not checked. UNVERIFIED.
+4. **Nandi's curse.** The Skanda Purana attribution is secondary. Valmiki's version (U2) is verified. Keep the Purana entry only as a secondary reference.
 
 ---
 
-## Still to do
-- Check every UV row against the verses before any episode uses it.
-- Verify B4 to B14 sarga numbers on the Sanskrit page.
-- Read the full Bala Kanda sarga list for any backstory missed in this survey.
-- The survey was built from search results and index pages. It is not a full read of all seven kandas.
+## Still to check
+- Every UV row.
+- Bala 1.8 to 1.10 for Rishyashringa's full story.
+- Bala 1.48 to 1.50 (Ahalya) and 1.51 to 1.57 (Vishvamitra) for verse numbers.
+- Aranya 3.1 to 3.7 for the Kabandha curse text.
+- This is a survey, not a full read of all seven kandas.
