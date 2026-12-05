@@ -32,15 +32,15 @@ Puranas have many versions. Always state which Purana and chapter a story comes 
 
 - **Story (S):** Ravana mocks Nandi, Shiva's bull, at Kailasa. Nandi curses him that monkeys will destroy him. The source named is the Skanda Purana, per a secondary discussion.
 - **Sanskrit list of curses (S):** a list of Ravana's curses records that "Nandikesvara cursed that Ravana and his kingdom would be destroyed by monkeys". The list's source is not identified.
-- **Vaishnava tradition (S):** adds that the monkeys' weapons are "nails and their teeth". This matches the verse-backed rule that vanaras fight with trees, rocks, and fists (6.43), not weapons.
-- **Valmiki link:** none found. Valmiki's reason for the vanaras is different: the gods create them to help Rama (1.17.17).
-- **Status:** S. Needs the Skanda Purana chapter and verse.
+- **Vaishnava tradition (S):** adds that the monkeys' weapons are "nails and their teeth". The Valmiki text also has vanaras fighting with trees and rocks. The reference for that (6.43) has not been checked yet, so it is UNVERIFIED.
+- **Valmiki link (V):** Valmiki's Uttara Kanda has the same curse. Nandi, Shiva's attendant, speaks to Ravana at Kailasa (16.13). He says monkeys will be born to bring about Ravana's destruction (16.15). Uttara Kanda is deferred, so this is recorded here only. Valmiki's own reason for the monkeys in the main plot is the gods' request to help Rama (1.17.2, 1.17.37).
+- **Status:** the curse is V in Valmiki Uttara 16 (deferred). The Skanda Purana attribution is S and needs its chapter and verse.
 
 ---
 
 ## 3. Hanuman as Shiva's manifestation (Shiva Purana)
 
-**Use:** optional, only if the story calls for Hanuman's divine origin. Keep Valmiki's Vayu-and-Anjana origin in the main episode (1.17.16).
+**Use:** optional, only if the story calls for Hanuman's divine origin. Valmiki's main origin is in Kishkindha 66, told by Jambavan: an apsara named Anjana is cursed to be a vanara, and Vayu is involved (4.66). Bala 1.17.16 only calls Hanuman the son of Marut.
 
 - **Source:** Shiva Purana, chapter 20, "The Incarnation of Hanumat" (translation by J. L. Shastri, 1950).
 - **What the chapter says (PV, from the translation page):**
@@ -58,5 +58,5 @@ Puranas have many versions. Always state which Purana and chapter a story comes 
 
 ## Open items
 1. Find the Sanskrit verse for Ravana and Kumbhakarna as Jaya and Vijaya (Bhagavata or a related text).
-2. Find the Skanda Purana chapter for Nandi's curse.
+2. Find the Skanda Purana chapter for Nandi's curse (Valmiki's own version is in Uttara 16.13 to 16.15).
 3. Decide on the Vayu question for Hanuman's origin.
