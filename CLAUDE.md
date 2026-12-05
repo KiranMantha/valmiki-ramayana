@@ -79,6 +79,26 @@ Rules for scene attire:
 - It is recorded in `docs/characters.md` under a `SCENE` heading so the owner can review it separately.
 - It is a design choice, not canon. Do not cite it as Valmiki.
 
+## Adding a new character
+
+Follow these steps in order. Do not skip one.
+
+1. **Find the verses.** List every verse where the character appears, with references (`kanda.sarga.shloka`).
+2. **Extract appearance from the verses only.** Quote the traits with references: complexion, build, face, eyes, hair, marks. Note who speaks when the description comes from a character rather than the narrator.
+3. **Run the claim tests.** Give each trait a verdict (CONFIRMED, PARTIAL, CONTRADICTED, NOT IN TEXT, UNVERIFIED) and add the rows to `VERIFICATION.md`.
+4. **Write the entry in `docs/characters.md`.**
+   - Verse-backed appearance, with references.
+   - Verse attire, if any, with references. Scene attire goes under the `SCENE` heading.
+   - A DESIGN palette note for colour, clearly marked as a design choice.
+   - A "Not yet verified" list for anything the verses don't cover.
+5. **Owner review.** Show the entry to the owner before any image is generated. This is gate G2 for that character.
+6. **Generate the reference sheet** only after approval. Lock it, and reuse its reference images in every later frame and video.
+7. **Changes go through the same steps.** If a trait changes, it needs a new verdict and owner approval, and the sheet is regenerated from the approved entry.
+
+If the verses never describe the character's appearance, the entry says so. Appearance stays neutral, and only the attire can be painted, as `SCENE`.
+
+Commit each new entry with its verse references in the commit message.
+
 ## Visual generation
 
 - Use only traits that have a CONFIRMED or PARTIAL verdict. Everything else stays neutral.
