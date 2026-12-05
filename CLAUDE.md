@@ -51,6 +51,15 @@ Rama's dark complexion is supported by 3.17.8 (*indiivara shyaamam*, dark like a
 - **Telugu renderings** (Tikkana, Viswanatha Satyanarayana, Ranganatha): used for Telugu wording and names only. Every line is checked against its Valmiki verse, and any divergence is logged. They never set canon.
 - **Tikkana's Nirvachanottara Ramayanamu:** the 1960 edition covers the Uttara Kanda, which is deferred. Its scans need OCR and verification before use.
 
+## Purana background (outside Valmiki)
+
+Puranas explain the *why* behind events. They never change the main plot.
+
+- **Main plot:** strictly Valmiki. Every scene, action, and line of dialogue in an episode comes from the verses.
+- **Purana use:** brief, labelled context only, such as a prologue, a cutaway, or a short explainer. Each use is tagged `PURANA` with its Purana, chapter, and verse.
+- **Status:** each Purana story records whether its verse is checked (PV), a secondary summary (S), or in conflict (X). Only PV entries should be shown on screen. S and X need owner approval.
+- **Details:** `docs/puranas.md`.
+
 ## Languages
 
 English and Telugu are active. The registry in `docs/WORKFLOW.md` allows more. A new language is one registry entry plus a translator and a verifier. Each dialogue line is keyed to its verse reference.
@@ -113,6 +122,7 @@ VERIFICATION.md                  claim-by-claim checks against the verses
 docs/WORKFLOW.md                 agents, stages, gates, feedback loop
 docs/STATUS.md                   status handoff
 docs/characters.md               verse-backed visual reference for each character
+docs/puranas.md                  Purana background stories (outside Valmiki, labelled)
 scenes/ep01-bala-kanda-shiva-bow/storyboard.md   Ep01 micro-shot storyboard
 ```
 
