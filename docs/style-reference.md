@@ -23,3 +23,11 @@ Source: reference-design-frames/ in the owner's local repo (not tracked in the s
 ## Status
 - Frames reviewed: 5 of 5.
 - Owner decision needed: keep 16:9 for episodes, or move to the Shorts layout.
+
+## Character style (owner direction, 2026-12-08)
+- Owner wants the characters to look like these frames: painterly, semi-realistic, rich lighting, expressive faces.
+- Rendering style can follow the frames. Appearance cannot. Features, skin, eyes, hair and marks come only from CONFIRMED or PARTIAL traits in characters.md. Everything else stays neutral.
+- Frame designs for Shiva, Neelkanth and the sea-serpent scene are not Valmiki's Rama story. Do not use them as canon for any Ramayana character.
+- Attire: verse attire is canon (for example, Sita's ochre silk, 3.46.12). Anything the verses leave open is SCENE attire, tagged in characters.md and not cited as Valmiki.
+- Do not feed the frames to a generator as a likeness reference. Lock reference sheets from approved, verse-backed entries (gate G3), then reuse those sheets.
+- Owner decision still open: keep 16:9 for episodes, or move to the vertical Shorts layout.
