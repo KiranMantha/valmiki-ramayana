@@ -31,3 +31,8 @@ Source: reference-design-frames/ in the owner's local repo (not tracked in the s
 - Attire: verse attire is canon (for example, Sita's ochre silk, 3.46.12). Anything the verses leave open is SCENE attire, tagged in characters.md and not cited as Valmiki.
 - Do not feed the frames to a generator as a likeness reference. Lock reference sheets from approved, verse-backed entries (gate G3), then reuse those sheets.
 - Owner decision still open: keep 16:9 for episodes, or move to the vertical Shorts layout.
+
+## Use clarification (owner, 2026-12-08)
+- The reference frames came from shots, but they are used only for design and character inspiration. They are not shot templates. Our shots come from our own storyboards (CLAUDE.md, micro-shots of 3 to 5 seconds).
+- The frames are 9:16. That doesn't matter, because they are reference only. Our output is 16:9.
+- The series keeps the same look and feel as the frames, within the rules above.
